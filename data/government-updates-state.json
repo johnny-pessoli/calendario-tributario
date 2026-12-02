@@ -1,30 +1,30 @@
 {
-  "checkedAt": "2026-11-30T23:26:53.645Z",
+  "checkedAt": "2026-12-02T08:01:55.029Z",
   "sources": {
     "rf-agenda-maio-2026": {
       "hash": "173ffa45a0ffaca6227f6ac99085bddf112844d7c7326d4cda21e021f687a841",
-      "checkedAt": "2026-11-30T23:26:53.645Z",
+      "checkedAt": "2026-12-02T08:01:55.029Z",
       "title": "Agenda Tributária",
       "updatedAt": "26/05/2026 22h28",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/maio"
     },
     "rf-dia-20-maio-2026": {
       "hash": "4e49e5a24065c05532a113aa4ffcf370b186ac2d3bab10628a5e4ba7c15b4569",
-      "checkedAt": "2026-11-30T23:26:53.645Z",
+      "checkedAt": "2026-12-02T08:01:55.029Z",
       "title": "Dia 20/05/2026",
       "updatedAt": "27/04/2026 16h58",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/maio/dia-20-05-2026"
     },
     "rf-dia-25-maio-2026": {
       "hash": "055deb213e48979a9f23a68fe2b3321e167915ec0d6fdb52570f144ff7a64e88",
-      "checkedAt": "2026-11-30T23:26:53.645Z",
+      "checkedAt": "2026-12-02T08:01:55.029Z",
       "title": "Dia 25/05/2026",
       "updatedAt": "27/04/2026 16h58",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/maio/dia-25-05-2026"
     },
     "rf-dia-29-maio-2026": {
       "hash": "7b13af3489755d7a07931f30b3206b5170a2fca056d01099434c87f191d2aec6",
-      "checkedAt": "2026-11-30T23:26:53.645Z",
+      "checkedAt": "2026-12-02T08:01:55.029Z",
       "title": "Dia 29/05/2026",
       "updatedAt": "27/04/2026 16h58",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/maio/dia-29-05-2026"
@@ -38,14 +38,14 @@
     },
     "simples-noticias": {
       "hash": "2924946bb94189fd417cff641488c40f5b577736843934ad96c47022652a1a83",
-      "checkedAt": "2026-11-30T23:26:53.645Z",
+      "checkedAt": "2026-12-02T08:01:55.029Z",
       "title": "Simples Nacional",
       "updatedAt": "18/02/2021",
       "url": "https://www8.receita.fazenda.gov.br/SIMPLESNACIONAL/Noticias/TodasNoticias.aspx"
     },
     "mte-fgts-digital": {
-      "hash": "b4e192df506af2f71ea49d1c87902245381ad4274aafa72cd53a218684681425",
-      "checkedAt": "2026-11-30T23:26:53.645Z",
+      "hash": "5bf3b20d7216a27cb31504f6f2ab899b800ddf62fa94a263016642e4a3d726ff",
+      "checkedAt": "2026-12-02T08:01:55.029Z",
       "title": "FGTS Digital",
       "updatedAt": null,
       "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital"

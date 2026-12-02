@@ -1,5 +1,5 @@
 window.GOVERNMENT_UPDATES = {
-  "checkedAt": "2026-11-30T23:26:53.645Z",
+  "checkedAt": "2026-12-02T08:01:55.029Z",
   "hasChanges": true,
   "changes": [
     {
@@ -13,14 +13,21 @@ window.GOVERNMENT_UPDATES = {
       ],
       "title": "FGTS Digital",
       "updatedAt": null,
-      "hash": "b4e192df506af2f71ea49d1c87902245381ad4274aafa72cd53a218684681425",
+      "hash": "5bf3b20d7216a27cb31504f6f2ab899b800ddf62fa94a263016642e4a3d726ff",
       "snippet": "FGTS Digital — Ministério do Trabalho e Emprego Ir para o Conteúdo 1 Ir para a Página Inicial 2 Ir para o menu de Navegação 3 Ir para a Busca 4 Ir para o Mapa do site 5 Atenção! Seu navegador não pode executar javascript. Alguns recursos podem não funcionar corretamente. --\u003E Abrir menu principal de navegação Nome do site --\u003E Ministério do Trabalho e Emprego",
       "changeType": "content-changed",
-      "previousCheckedAt": "2026-11-29T18:43:51.230Z",
+      "previousCheckedAt": "2026-11-30T23:26:53.645Z",
       "previousUpdatedAt": null
     }
   ],
   "errors": [
+    {
+      "id": "rf-simples-prorrogacao-mg-2026",
+      "name": "Receita Federal - Prorrogacao Simples Nacional MG 2026",
+      "authority": "Receita Federal",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/marco/simples-nacional-prazos-de-tributos-sao-prorrogados-para-contribuintes-de-municipios-mineiros-atingidos-por-fortes-chuvas",
+      "message": "HTTP 503"
+    },
     {
       "id": "govbr-mei-das",
       "name": "Gov.br - MEI DAS Mensal",
