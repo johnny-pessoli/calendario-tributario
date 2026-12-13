@@ -1,5 +1,5 @@
 window.GOVERNMENT_UPDATES = {
-  "checkedAt": "2026-12-12T03:26:33.597Z",
+  "checkedAt": "2026-12-13T02:03:20.502Z",
   "hasChanges": true,
   "changes": [
     {
@@ -16,10 +16,10 @@ window.GOVERNMENT_UPDATES = {
       ],
       "title": "Simples Nacional",
       "updatedAt": "18/02/2021",
-      "hash": "1f0b38a27b74b423a57fe572f9f1ea110a5c8803e529bbe5625433515a5979d8",
+      "hash": "6502afa6140fda818aa89dcf7fd7fde021de3b99eab9a7d0c3faa94eca810505",
       "snippet": "Simples Nacional Simples Nacional Texto da pesquisa Serviços Públicos Consulta Optantes PGMEI - Programa Gerador do DAS para o MEI DASN SIMEI - Declaração Anual para o MEI Serviços com Controle de Acesso Simples Nacional Simei Entes Federados Portal dos Entes Federados Convênios Notícias Conteúdo de Apoio Manuais Legislação Estatísticas Agenda Canais de Aten",
       "changeType": "content-changed",
-      "previousCheckedAt": "2026-12-11T03:34:23.408Z",
+      "previousCheckedAt": "2026-12-12T03:26:33.597Z",
       "previousUpdatedAt": "18/02/2021"
     }
   ],
