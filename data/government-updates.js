@@ -1,15 +1,8 @@
 window.GOVERNMENT_UPDATES = {
-  "checkedAt": "2026-12-24T17:18:55.210Z",
+  "checkedAt": "2026-12-25T17:15:17.810Z",
   "hasChanges": false,
   "changes": [],
   "errors": [
-    {
-      "id": "rf-agenda-maio-2026",
-      "name": "Receita Federal - Agenda Tributaria Maio/2026",
-      "authority": "Receita Federal",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/maio",
-      "message": "fetch failed"
-    },
     {
       "id": "govbr-mei-das",
       "name": "Gov.br - MEI DAS Mensal",
