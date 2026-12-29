@@ -1,5 +1,5 @@
 window.GOVERNMENT_UPDATES = {
-  "checkedAt": "2026-12-28T20:51:39.341Z",
+  "checkedAt": "2026-12-29T18:06:46.596Z",
   "hasChanges": false,
   "changes": [],
   "errors": [
